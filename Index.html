@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">S</span>
+                <span>SpendWise</span>
+            </div>
+
+            <p class="nav-label">MENU</p>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">
+                    <span>▦</span> Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span>↗</span> Transactions
+                </a>
+                <a href="#" class="nav-item">
+                    <span>◷</span> Budgets
+                </a>
+                <a href="#" class="nav-item">
+                    <span>▤</span> Reports
+                </a>
+                <a href="#" class="nav-item">
+                    <span>⚙</span> Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-note">
+                <p>Smart money habits start here.</p>
+                <span>Plan • Track • Save</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="top-header">
+                <div class="welcome">
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+
+                <div class="profile">
+                    <span class="notification">♧</span>
+                    <div class="avatar">S</div>
+                    <div>
+                        <strong>Student User</strong>
+                        <small>Personal Account</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Introduction -->
+            <section class="overview">
+                <div>
+                    <h2>Monthly Overview</h2>
+                    <p>Your spending categories at a glance.</p>
+                </div>
+                <span class="month-label">November 2026</span>
+            </section>
+
+            <!-- Category Cards -->
+            <section class="category-grid">
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon food">🍽</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Food</h3>
+                        <p>Groceries and meals</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$250.00</strong>
+                        <span>25% of budget</span>
+                    </div>
+                </article>
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon transport">🚗</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Transport</h3>
+                        <p>Travel and fuel</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$120.00</strong>
+                        <span>12% of budget</span>
+                    </div>
+                </article>
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon rent">🏠</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Rent</h3>
+                        <p>House and accommodation</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$600.00</strong>
+                        <span>60% of budget</span>
+                    </div>
+                </article>
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon entertainment">🎬</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Entertainment</h3>
+                        <p>Leisure and activities</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$80.00</strong>
+                        <span>8% of budget</span>
+                    </div>
+                </article>
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon savings">💰</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Savings</h3>
+                        <p>Future financial goals</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$300.00</strong>
+                        <span>30% of budget</span>
+                    </div>
+                </article>
+
+                <article class="category-card" tabindex="0">
+                    <div class="card-top">
+                        <span class="category-icon utilities">💡</span>
+                        <span class="status">Monthly</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Utilities</h3>
+                        <p>Electricity and water</p>
+                    </div>
+                    <div class="card-bottom">
+                        <strong>$90.00</strong>
+                        <span>9% of budget</span>
+                    </div>
+                </article>
+
+            </section>
+
+            <footer class="footer">
+                <p>SpendWise Dashboard © 2026. Manage your money wisely.</p>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
